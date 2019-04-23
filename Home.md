@@ -33,10 +33,10 @@ cd SDT-example-cloud
             "nsapi.default-wifi-ssid"           : "\"your ssid\"",
             "nsapi.default-wifi-password"       : "\"your Password\""
         },
+        [snip]
         "SDT64B": {
             "target.network-default-interface-type" : "WIFI",
-            "update-client.bootloader-details"      : "0x00007188",
-            "update-client.application-details"     : "(40*1024)",
+            [snip]
         },
         [snip]
     }
